@@ -1,0 +1,33 @@
+[gd_scene format=4 uid="uid://bssjjygu83iwl"]
+
+[ext_resource type="Script" uid="uid://da11xjja1ocm7" path="res://Scripts/AudioManager.gd" id="1_hp1cr"]
+[ext_resource type="AudioStream" uid="uid://cyjn00m1ehkp1" path="res://Assets/Sound/FX/jump.wav" id="2_esrla"]
+[ext_resource type="AudioStream" uid="uid://d2yw2hs5pd8cm" path="res://Assets/Sound/FX/coin_pickup.wav" id="3_qes3j"]
+[ext_resource type="AudioStream" uid="uid://b5gyns7mtiq0d" path="res://Assets/Sound/FX/hurt.wav" id="4_84782"]
+[ext_resource type="AudioStream" uid="uid://cbquowt7cd3d6" path="res://Assets/Sound/FX/level_complete.wav" id="5_84782"]
+[ext_resource type="AudioStream" uid="uid://dfvoyva8alq2m" path="res://Assets/Sound/background_music.mp3" id="6_muzik"]
+
+[node name="AudioManager" type="Node" unique_id=1238805480]
+script = ExtResource("1_hp1cr")
+
+[node name="JumpSfx" type="AudioStreamPlayer" parent="." unique_id=1430046735]
+stream = ExtResource("2_esrla")
+volume_db = -3.0
+
+[node name="CoinPickup" type="AudioStreamPlayer" parent="." unique_id=13083367]
+stream = ExtResource("3_qes3j")
+
+[node name="DeathSfx" type="AudioStreamPlayer" parent="." unique_id=1890563527]
+stream = ExtResource("4_84782")
+volume_db = -3.0
+
+[node name="RespawnSfx" type="AudioStreamPlayer" parent="." unique_id=1420139800]
+
+[node name="LevelCompleteSfx" type="AudioStreamPlayer" parent="." unique_id=903905883]
+stream = ExtResource("5_84782")
+volume_db = -4.0
+
+[node name="Music" type="AudioStreamPlayer" parent="." unique_id=1961960917]
+stream = ExtResource("6_muzik")
+volume_db = -12.0
+autoplay = true

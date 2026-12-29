@@ -1,0 +1,22 @@
+[gd_scene format=3 uid="uid://cyti38f0lagf2"]
+
+[ext_resource type="Script" uid="uid://dlsrb11rgmv50" path="res://Scripts/LevelFinishDoor.gd" id="1_bto8y"]
+[ext_resource type="Texture2D" uid="uid://qf15htnvd7un" path="res://Assets/CandyTiles/seker_kapi.png" id="2_ahmow"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_34g1n"]
+size = Vector2(135, 155)
+
+[node name="LevelFinishDoor" type="Area2D" unique_id=1993793645]
+script = ExtResource("1_bto8y")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=588848871]
+position = Vector2(1, -7.6293945e-06)
+scale = Vector2(0.110925764, 0.123005524)
+texture = ExtResource("2_ahmow")
+region_rect = Rect2(321, 320, 63, 129.5)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1003816609]
+position = Vector2(0.5, 1.5)
+shape = SubResource("RectangleShape2D_34g1n")
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]

@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://1mt7ux2ddag6"]
+
+[ext_resource type="Script" uid="uid://devuht0o4ftp5" path="res://Scenes/story.gd" id="1_pwpkg"]
+[ext_resource type="Texture2D" uid="uid://b4nxk2sdbjdsk" path="res://Assets/Story/story_01.png" id="2_bl70o"]
+[ext_resource type="Texture2D" uid="uid://b664gxkath0hn" path="res://Assets/Story/story_02.png" id="3_lsxa0"]
+[ext_resource type="Texture2D" uid="uid://cj1vihewar7p4" path="res://Assets/Story/story_03.png" id="4_3kkm8"]
+[ext_resource type="Texture2D" uid="uid://cx1al7uopqgdo" path="res://Assets/Story/story_04.png" id="5_v7bqa"]
+[ext_resource type="Texture2D" uid="uid://c50epwttov2an" path="res://Assets/Story/story_05.png" id="6_1caxf"]
+[ext_resource type="Texture2D" uid="uid://b47qokhdtrli8" path="res://Assets/Story/story_06.png" id="7_w255t"]
+
+[node name="Story" type="Control" unique_id=783055598]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_pwpkg")
+story_images = Array[Texture2D]([ExtResource("2_bl70o"), ExtResource("3_lsxa0"), ExtResource("4_3kkm8"), ExtResource("5_v7bqa"), ExtResource("6_1caxf"), ExtResource("7_w255t")])
